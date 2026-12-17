@@ -1,4 +1,4 @@
-# audplay
+# mp3-wav
 
 # Restrictions
 
