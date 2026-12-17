@@ -1,0 +1,128 @@
+
+/* =========================================
+   SITE FOOTER
+   Advertising, navigation and copyright
+========================================= */
+
+/* Footer */
+
+.site-footer {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    background: var(--site-bg);
+    border-top: 1px solid var(--site-border);
+}
+
+.site-footer__inner {
+    width: 100%;
+    margin: 0;
+    padding: 24px var(--site-page-padding);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background: var(--site-bg);
+}
+
+/* Advertising block */
+
+.site-footer__advertising {
+    width: 70%;
+    min-height: 0;
+    margin-left: auto;
+    margin-right: auto;
+
+    background: var(--site-panel);
+}
+
+/* Footer navigation */
+
+.site-footer__nav {
+    order: 2;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+
+    text-align: center;
+    line-height: 1.8;
+}
+
+.site-footer__nav a {
+    color: var(--site-muted);
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.site-footer__nav a:not(:last-child)::after {
+    content: " | ";
+    color: var(--site-border);
+    white-space: pre;
+    padding: 0 8px;
+}
+
+.site-footer__nav a:hover {
+    color: var(--site-accent);
+}
+
+/* Copyright */
+
+.site-footer__content {
+    order: 3;
+    width: 100%;
+    color: var(--site-muted);
+    text-align: center;
+}
+
+/* Mobile footer */
+
+@media (max-width: 767px) {
+
+    .site-footer__advertising {
+        width: 100%;
+    }
+
+    .site-footer__nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .site-footer__nav a:not(:last-child)::after {
+        content: none;
+    }
+}
+
+
+/* Footer navigation separator */
+
+.site-footer__nav {
+    align-items: center;
+}
+
+.site-footer__separator {
+    color: var(--site-muted);
+    opacity: 0.65;
+    font-size: 13px;
+    line-height: 1;
+}
+
+@media (max-width: 768px) {
+    .site-footer__separator {
+        display: none;
+    }
+}
+
+/* Remove old pseudo-element separator */
+
+.site-footer__nav a:not(:last-child)::after {
+    content: none;
+    display: none;
+}

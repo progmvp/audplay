@@ -1,0 +1,122 @@
+
+/* =========================================
+   SITE PAGES
+   About, help and legal information
+========================================= */
+
+.site-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 36px auto;
+    color: var(--site-text);
+}
+
+.site-page h1 {
+    margin: 0 0 24px;
+    color: var(--site-text);
+    font-size: 28px;
+}
+
+.site-page h2 {
+    margin: 28px 0 12px;
+    color: var(--site-text);
+    font-size: 20px;
+}
+
+.site-page p,
+.site-page li {
+    color: var(--site-muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.site-page p {
+    margin: 0 0 16px;
+}
+
+.site-page ul {
+    padding-left: 24px;
+}
+
+/* Mobile pages */
+
+@media (max-width: 767px) {
+
+    .site-page {
+        width: 100%;
+        margin: 24px auto;
+    }
+
+    .site-page h1 {
+        font-size: 23px;
+    }
+
+    .site-page h2 {
+        font-size: 19px;
+    }
+
+    .site-page p,
+    .site-page li {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   INTERNAL PAGE ACTIONS
+========================================= */
+
+.site-page__meta {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--site-border);
+    color: var(--site-muted);
+    font-size: 13px;
+}
+
+.site-page__actions {
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+.site-page__back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 11px 18px;
+    border: 1px solid var(--site-accent);
+    border-radius: 6px;
+    background: var(--site-panel);
+    color: var(--site-accent);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.site-page__back:hover {
+    background: var(--site-accent);
+    color: var(--site-bg);
+}
+
+.site-page__back span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .site-page__meta {
+        margin-top: 26px;
+    }
+
+    .site-page__back {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
